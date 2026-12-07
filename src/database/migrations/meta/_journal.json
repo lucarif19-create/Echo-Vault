@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1783786425792,
+      "tag": "0000_overrated_hex",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1783924827181,
+      "tag": "0001_dear_tattoo",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796673351778,
+      "tag": "0002_calm_the_renegades",
+      "breakpoints": true
+    }
+  ]
+}
