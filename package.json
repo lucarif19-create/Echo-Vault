@@ -10,6 +10,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev:api": "tsx watch src/api/server.ts",
     "dev:worker": "tsx watch src/scheduler/worker.ts",
+    "start": "tsx src/api/server.ts & tsx src/scheduler/worker.ts",
     "build": "tsc",
     "generate": "tsx src/scripts/generate-case.ts",
     "bulk-generate": "tsx src/scripts/bulk-generate.ts",
